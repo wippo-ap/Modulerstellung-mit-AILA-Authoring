@@ -434,7 +434,7 @@ Das Ausgabeformat ist **LiaScript**, eine Erweiterung von Markdown. Der Text wir
 
 Sieh dir das Cameo-Anleitungsvideo an.
 
-!?[Cameo-Anleitungsvideo](05-Cameo_Anleitungsvideo_FraunhoferPowerPoint.mp4)
+<iframe src="https://fraunhofer-my.sharepoint.com/personal/andreas_pippow_fit_fraunhofer_de/_layouts/15/embed.aspx?UniqueId=b44a6c65-a267-40c4-b3e9-f9f7c9771820&embed=%7B%22ust%22%3Atrue%2C%22hv%22%3A%22CopyEmbedCode%22%7D&referrer=StreamWebApp&referrerScenario=EmbedDialog.Create&t=1" style="display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0;" scrolling="no" allowfullscreen title="05-Cameo_Anleitungsvideo_Fraunhofer PowerPoint.mp4"></iframe>
 
 <details class="fh-accordion">
 
